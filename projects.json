@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "E-Commerce Platform",
+        "description": "A full-featured e-commerce platform built with React and Node.js, featuring product catalog, shopping cart, and secure checkout process.",
+        "image": "ecommerce.jpg",
+        "link": "https://github.com/example/ecommerce"
+    },
+    {
+        "id": 2,
+        "title": "Task Management Application",
+        "description": "A collaborative task management tool with real-time updates, drag-and-drop interface, and team collaboration features.",
+        "image": "taskapp.jpg",
+        "link": "https://github.com/example/taskapp"
+    },
+    {
+        "id": 3,
+        "title": "Weather Dashboard",
+        "description": "A responsive weather dashboard that fetches real-time weather data from an external API and displays forecasts with interactive charts.",
+        "image": "weather.jpg",
+        "link": "https://github.com/example/weather-dashboard"
+    },
+    {
+        "id": 4,
+        "title": "Social Media Analytics",
+        "description": "An analytics dashboard for tracking social media metrics, engagement rates, and audience demographics across multiple platforms.",
+        "image": "analytics.jpg",
+        "link": "https://github.com/example/social-analytics"
+    },
+    {
+        "id": 5,
+        "title": "Personal Blog Platform",
+        "description": "A minimalist blogging platform with markdown support, responsive design, and SEO optimization for content creators.",
+        "image": "blog.jpg",
+        "link": "https://github.com/example/blog-platform"
+    },
+    {
+        "id": 6,
+        "title": "Online Learning Portal",
+        "description": "An interactive learning management system with course creation, video hosting, assignments, and student progress tracking.",
+        "image": "learning.jpg",
+        "link": "https://github.com/example/learning-portal"
+    }
+]
